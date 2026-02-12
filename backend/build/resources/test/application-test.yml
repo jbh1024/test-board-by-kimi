@@ -1,0 +1,39 @@
+spring:
+  config:
+    activate:
+      on-profile: test
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database-platform: org.hibernate.dialect.H2Dialect
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  sql:
+    init:
+      mode: never
+
+jwt:
+  secret: testSecretKeyForJwtTokenGenerationInTestEnvironment12345
+  access-token-validity: 60000  # 1분
+  refresh-token-validity: 120000  # 2분
+
+file:
+  upload-dir: ./test-uploads
+  max-size: 10485760
+  allowed-extensions: jpg,jpeg,png,gif,pdf,doc,docx
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+    com.example.board: DEBUG
+    org.hibernate.SQL: DEBUG
