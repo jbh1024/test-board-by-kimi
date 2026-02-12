@@ -1,0 +1,145 @@
+# ============================================================
+# Backend - Gradle & Java
+# ============================================================
+# Gradle
+backend/.gradle/
+backend/build/
+backend/out/
+backend/!gradle/wrapper/gradle-wrapper.jar
+backend/!**/src/main/**/build/
+backend/!**/src/test/**/build/
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Kotlin
+.kotlin/
+
+# ============================================================
+# Frontend - Node.js & React
+# ============================================================
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+frontend/build/
+frontend/*.local
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# Editor directories and files
+frontend/.vscode/*
+!frontend/.vscode/extensions.json
+frontend/.idea
+
+# TypeScript
+frontend/*.tsbuildinfo
+
+# Testing
+frontend/coverage/
+
+# Temporary files
+frontend/*.suo
+frontend/*.ntvs*
+frontend/*.njsproj
+frontend/*.sln
+frontend/*.sw?
+
+# ============================================================
+# IDE - IntelliJ IDEA
+# ============================================================
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/gradle.xml
+.idea/libraries/
+.idea/modules.xml
+.idea/*.iml
+.idea/modules
+*.iml
+*.ipr
+*.iws
+
+# ============================================================
+# OS Generated Files
+# ============================================================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# ============================================================
+# Application Specific
+# ============================================================
+# Uploads (generated at runtime)
+uploads/
+test-uploads/
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# ============================================================
+# Keep Important Files
+# ============================================================
+!README.md
+!LICENSE
+!CHANGELOG.md
+!.gitkeep

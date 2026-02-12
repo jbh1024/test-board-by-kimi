@@ -55,16 +55,16 @@ class SecurityConfig(
             .authorizeHttpRequests {
                 it
                     // Public endpoints
-                    .requestMatchers("/auth/**").permitAll()
-                    .requestMatchers(HttpMethod.GET, "/posts/**").permitAll()
-                    .requestMatchers(HttpMethod.GET, "/categories/**").permitAll()
-                    .requestMatchers("/files/*/download").permitAll()
+                    .requestMatchers("/auth/**", "/api/auth/**").permitAll()
+                    .requestMatchers(HttpMethod.GET, "/posts/**", "/api/posts/**").permitAll()
+                    .requestMatchers(HttpMethod.GET, "/categories/**", "/api/categories/**").permitAll()
+                    .requestMatchers("/files/*/download", "/api/files/*/download").permitAll()
                     
                     // Admin endpoints
-                    .requestMatchers("/admin/**").hasAnyRole("ADMIN", "MANAGER")
-                    .requestMatchers(HttpMethod.DELETE, "/posts/**").hasRole("ADMIN")
-                    .requestMatchers(HttpMethod.DELETE, "/comments/**").hasRole("ADMIN")
-                    .requestMatchers(HttpMethod.DELETE, "/files/**").hasRole("ADMIN")
+                    .requestMatchers("/admin/**", "/api/admin/**").hasAnyRole("ADMIN", "MANAGER")
+                    .requestMatchers(HttpMethod.DELETE, "/posts/**", "/api/posts/**").hasRole("ADMIN")
+                    .requestMatchers(HttpMethod.DELETE, "/comments/**", "/api/comments/**").hasRole("ADMIN")
+                    .requestMatchers(HttpMethod.DELETE, "/files/**", "/api/files/**").hasRole("ADMIN")
                     
                     // Authenticated endpoints
                     .anyRequest().authenticated()
